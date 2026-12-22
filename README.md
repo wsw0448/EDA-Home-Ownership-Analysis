@@ -65,17 +65,14 @@ Table 1 summarizes the numeric variables. Mean income is well above the median, 
 
 Table 1. Descriptive Statistics
 
-| Variable | Mean | Median | Standard Deviation |
+**Table 1. Descriptive Statistics**
 
-| --- | --- | --- | --- |
-
-| Household income | $112,832 | $80,134 | $123,643 |
-
-| Householder age | 55.6 | 57 | 17.5 |
-
-| Hours worked per week | 39.3 | 40 | 12.6 |
-
-| Commute (minutes) | 27.1 | 20 | 23.3 |
+| Variable                  | Mean     | Median  | Standard Deviation |
+|:--------------------------|---------:|--------:|-------------------:|
+| Household income          | $112,832 | $80,134 | $123,643           |
+| Householder age           | 55.6     | 57      | 17.5               |
+| Hours worked per week     | 39.3     | 40      | 12.6               |
+| Commute (minutes)         | 27.1     | 20      | 23.3               |
 
 Overall, 73.1% of households own their home: 41.0% with a mortgage and 32.1% without one, while 25.1% rent (Figure 2).
 
