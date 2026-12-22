@@ -1,8 +1,9 @@
 # Data Science Project
 
+
 ## Degrees, Jobs, and Homeownership: How Education and Work Relate to Owning a Home
 
-Andrew Beaverson and Seon Ung Wang
+**Andrew Beaverson and Seon Ung Wang**
 
 # Introduction
 
