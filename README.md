@@ -206,65 +206,37 @@ Waskom, M. L. (2021). seaborn: Statistical data visualization. Journal of Open S
 
 Columns marked (new) were created by us; the rest come from the Census files.
 
-Table A1. Variables Used in the Analysis
+**Table A1. Variables Used in the Analysis**
 
-| Variable | Description | Data Type |
-
-| --- | --- | --- |
-
-| SERIALNO | Household ID, used to merge the two files | str |
-
-| STATE | State code (01 to 56) | int |
-
-| PUMA | Area within the state of about 100,000 people | int |
-
-| TYPEHUGQ | Type of unit: housing unit or group quarters | int |
-
-| TEN | Tenure: 1 = owned with mortgage, 2 = owned free and clear, 3 = rented, 4 = no rent | float |
-
-| HINCP | Household income in the past 12 months | float |
-
-| ADJINC | Factor to adjust income to 2023 dollars | int |
-
-| WIF | Number of workers in the family (families only) | float |
-
-| WGTP | Household survey weight | int |
-
-| RELSHIPP | Relationship to householder (20 = householder) | int |
-
-| AGEP | Age in years | int |
-
-| SCHL | Highest level of school completed (24 codes) | float |
-
-| ESR | Employment status | float |
-
-| COW | Type of employer (class of worker) | float |
-
-| WKHP | Usual hours worked per week (99 = 99 or more) | float |
-
-| JWMNP | Travel time to work in minutes (888 = hidden) | float |
-
-| OCCP | Occupation code (loaded but not used) | float |
-
-| owns (new) | True if the household owns its home | bool |
-
-| tenure (new) | Readable label for TEN | str |
-
-| owner_renter (new) | Owner or Non-owner | str |
-
-| adj_income (new) | Household income in 2023 dollars | float |
-
-| employment (new) | Readable label for ESR | str |
-
-| worker_class (new) | Readable label for COW | str |
-
-| edu_level (new) | Education grouped into 6 levels | category |
-
-| age_group (new) | Age grouped into ten-year groups | category |
-
-| income_bracket (new) | Income grouped into 6 brackets | category |
-
-| workers (new) | 1 worker or 2 workers (families only) | str |
+| Variable             | Description                                      | Data Type |
+|:---------------------|:-------------------------------------------------|:----------|
+| SERIALNO             | Household ID, used to merge the two files       | str       |
+| STATE                | State code (01 to 56)                           | int       |
+| PUMA                 | Area within the state of about 100,000 people   | int       |
+| TYPEHUGQ             | Type of unit: housing unit or group quarters    | int       |
+| TEN                  | Tenure: 1 = owned with mortgage, 2 = owned free and clear, 3 = rented, 4 = no rent | float |
+| HINCP                | Household income in the past 12 months          | float     |
+| ADJINC               | Factor to adjust income to 2023 dollars         | int       |
+| WIF                  | Number of workers in the family (families only) | float     |
+| WGTP                 | Household survey weight                         | int       |
+| RELSHIPP             | Relationship to householder (20 = householder)  | int       |
+| AGEP                 | Age in years                                    | int       |
+| SCHL                 | Highest level of school completed (24 codes)    | float     |
+| ESR                  | Employment status                               | float     |
+| COW                  | Type of employer (class of worker)              | float     |
+| WKHP                 | Usual hours worked per week (99 = 99 or more)   | float     |
+| JWMNP                | Travel time to work in minutes (888 = hidden)   | float     |
+| OCCP                 | Occupation code (loaded but not used)           | float     |
+| owns (new)           | True if the household owns its home             | bool      |
+| tenure (new)         | Readable label for TEN                          | str       |
+| owner_renter (new)   | Owner or Non-owner                               | str       |
+| adj_income (new)     | Household income in 2023 dollars                | float     |
+| employment (new)     | Readable label for ESR                          | str       |
+| worker_class (new)   | Readable label for COW                          | str       |
+| edu_level (new)      | Education grouped into 6 levels                 | category  |
+| age_group (new)      | Age grouped into ten-year groups                | category  |
+| income_bracket (new) | Income grouped into 6 brackets                  | category  |
+| workers (new)        | 1 worker or 2 workers (families only)           | str       |
 
 # Contributions
 
